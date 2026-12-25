@@ -4,303 +4,365 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MD Sabbir Hossen Sohag | Sales, Distribution and Supply Chain</title>
-<meta name="claude:search" content="A clean, corporate personal portfolio website in white and navy with a blue accent. It introduces a territory officer in sales and distribution, with a profile photo, key results, skills, an experience timeline, education, certificates, activities, projects and contact details. Similar to an executive resume or LinkedIn style site.">
 <meta name="description" content="Portfolio of MD Sabbir Hossen Sohag: Territory Officer at Robi Axiata PLC, BBA in Banking and Insurance, learning supply chain and generative AI.">
+<meta name="theme-color" content="#1c244a">
 <link rel="icon" href="profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b2545;--navy2:#13315c;--blue:#1d4ed8;--blue2:#1e40af;--sky:#eaf1ff;--ink:#1f2937;--muted:#5b6575;--line:#e3e8ef;--soft:#f6f8fb;color-scheme:light}
+:root{--bg:#1c244a;--deep:#0f1533;--ink:#f1f1f0;--dim:rgba(241,241,240,.62);--faint:rgba(241,241,240,.16);--line:rgba(241,241,240,.26);--glass:rgba(255,255,255,.045);--yellow:#fff200;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.7 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans",Verdana,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,h4,p{margin:0}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.serif{font-family:"Playfair Display",Georgia,serif}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+h1,h2,h3,h4,p{margin:0;font-weight:400}
+.glow{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(70vmax 55vmax at 12% -8%,rgba(214,224,255,.62),rgba(120,140,220,.22) 38%,transparent 68%),radial-gradient(60vmax 60vmax at 105% 110%,rgba(8,12,40,.9),transparent 60%),linear-gradient(160deg,#26306a 0%,#1c244a 45%,#141a3c 100%)}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px}
+.br{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);transition:color .2s}
+a.br:hover{color:var(--ink)}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
 .reveal.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(255,255,255,.97);border-top:4px solid var(--blue);border-bottom:1px solid var(--line)}
-nav .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1120px;margin:0 auto;padding:12px 24px}
-.brand{display:flex;align-items:center;gap:10px;font:700 19px "Playfair Display",serif;color:var(--navy);white-space:nowrap}
-.brand span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:600 13px Inter,sans-serif;letter-spacing:.5px}
-nav ul{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
-nav ul a{display:block;padding:8px 12px;font-size:14px;font-weight:500;color:var(--muted);border-radius:6px;transition:color .2s,background .2s}
-nav ul a:hover{color:var(--navy);background:var(--soft)}
-nav ul a.act{color:var(--blue);background:var(--sky)}
-nav .cta{margin-left:8px;background:var(--blue);color:#fff!important;padding:8px 16px}
-nav .cta:hover{background:var(--blue2)!important}
-.tog{display:none;background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:8px;width:44px;height:40px;font-size:17px;cursor:pointer}
-@media(max-width:940px){.tog{display:block}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 16px}nav ul.open{display:flex}nav ul a{padding:12px 10px;font-size:15px}nav .cta{margin:6px 0 0;text-align:center}}
+.top{position:fixed;top:0;left:0;right:0;z-index:20;background:linear-gradient(rgba(28,36,74,.92) 55%,rgba(28,36,74,0));padding:16px 22px 26px}
+.top .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.top .in > :last-child{justify-self:end}
+.mark{font-size:19px;letter-spacing:.28em;white-space:nowrap;text-transform:uppercase;font-weight:300;color:rgba(241,241,240,.85);padding-left:.28em}
 
-.hero{padding:150px 0 70px;background:linear-gradient(180deg,#f3f6fb 0%,#fff 100%)}
-.hgrid{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--blue)}
-.hero h1{font:700 clamp(38px,5.6vw,60px)/1.08 "Playfair Display",serif;color:var(--navy);margin-bottom:18px}
-.lead{font-size:18px;color:var(--muted);max-width:560px;margin-bottom:22px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;max-width:600px}
-.tags span{font-size:13px;font-weight:500;color:var(--navy2);background:#fff;border:1px solid var(--line);padding:4px 12px;border-radius:30px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px;border:1.5px solid var(--blue);transition:all .2s}
-.btn.solid{background:var(--blue);color:#fff}
-.btn.solid:hover{background:var(--blue2);border-color:var(--blue2)}
-.btn.line{color:var(--blue);background:#fff}
-.btn.line:hover{background:var(--sky)}
-.soc{display:flex;gap:10px}
-.soc a{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:16px;transition:all .2s}
-.soc a:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-.photo{position:relative;justify-self:center;width:min(100%,340px)}
-.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:14px;background:var(--navy)}
-.photo img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#fff;border:6px solid #fff;box-shadow:0 18px 40px rgba(11,37,69,.18)}
-.badge{position:absolute;left:-22px;bottom:26px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;box-shadow:0 10px 24px rgba(11,37,69,.12);display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.35}
-.badge i{color:var(--blue);font-size:20px}
-.badge b{display:block;color:var(--navy);font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.stats div{padding:22px 24px;border-right:1px solid var(--line)}
-.stats div:last-child{border-right:0}
-.stats b{display:block;font:700 32px/1.1 "Playfair Display",serif;color:var(--navy)}
-.stats span{font-size:14px;color:var(--muted)}
-@media(max-width:860px){.hgrid{grid-template-columns:1fr;gap:44px}.photo{grid-row:1;width:min(78%,280px)}.hero{padding-top:120px}.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.badge{left:-12px}}
+.hero{padding:120px 0 60px}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(42px,7.6vw,86px);line-height:.98;letter-spacing:-.01em;text-transform:uppercase;margin:6px 0 20px}
+.hero .tag{font-size:clamp(17px,2vw,21px);color:rgba(241,241,240,.9);max-width:520px;margin-bottom:22px}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.portrait{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--glass);padding:10px}
+.portrait img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.portrait .bar{position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:rgba(28,36,74,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.portrait .bar span:last-child{color:var(--dim)}
+.portrait .bar{flex-wrap:wrap;row-gap:4px}.portrait .bar span{white-space:nowrap}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr;gap:34px}.hero{padding-top:96px}}
 
-.sec{padding:96px 0}
-.alt{background:var(--soft)}
-.head{margin-bottom:44px}
-.head small{display:block;font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
-.head h2{font:700 clamp(28px,3.6vw,38px)/1.15 "Playfair Display",serif;color:var(--navy)}
-.head h2::after{content:"";display:block;width:56px;height:3px;background:var(--blue);margin-top:16px}
-.two{display:grid;grid-template-columns:1.1fr 1fr;gap:48px}
-.two p{margin-bottom:16px;color:var(--ink)}
-.two p:first-child{font-size:18px;color:var(--navy)}
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.skills span{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:8px;font-size:14.5px;font-weight:500;color:var(--navy2)}
-.skills i{color:var(--blue);width:18px;text-align:center}
-.skills h3{grid-column:1/-1;font:600 15px Inter,sans-serif;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
-@media(max-width:860px){.two{grid-template-columns:1fr;gap:34px}}
-@media(max-width:440px){.skills{grid-template-columns:1fr}}
+.sec{padding:80px 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 30px;padding-bottom:22px;margin-bottom:34px;border-bottom:1px solid var(--line)}
+.shead h2{font-size:clamp(32px,5.2vw,52px);line-height:1.02;text-transform:uppercase;letter-spacing:-.005em}
+.shead p{color:var(--dim);font-size:15px;max-width:420px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 
-.tl{position:relative;border-left:2px solid var(--line);margin-left:8px}
-.ti{position:relative;display:grid;grid-template-columns:210px 1fr;gap:28px;padding:0 0 40px 34px}
-.ti:last-child{padding-bottom:0}
-.ti::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
-.ti .when{font-size:14px;font-weight:600;color:var(--blue);padding-top:2px}
-.ti .body{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;transition:box-shadow .25s,border-color .25s}
-.ti .body:hover{border-color:#c9d6ea;box-shadow:0 12px 28px rgba(11,37,69,.08)}
-.ti h3{display:flex;align-items:center;gap:10px;font:700 21px/1.3 "Playfair Display",serif;color:var(--navy)}
-.ti h3 i{font-size:16px;color:var(--blue)}
-.ti .role{font-weight:600;color:var(--navy2);margin:4px 0 8px;font-size:15px}
-.ti p{color:var(--muted);font-size:15.5px}
-@media(max-width:760px){.ti{grid-template-columns:1fr;gap:8px;padding-left:26px}}
+.biohead{padding:26px 28px;margin-bottom:18px}
+.biohead h2{font-size:15px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.biohead .br{display:block;margin:6px 0 18px}
+.biohead hr{border:0;border-top:1px solid var(--line);margin:0 0 18px}
+.biohead p{font-size:18px;max-width:820px}
+.story{display:grid;gap:18px}
+.story a{display:block;padding:26px 28px;position:relative;transition:border-color .25s,background .25s}
+.story a:hover{border-color:rgba(241,241,240,.55);background:rgba(255,255,255,.07)}
+.story h3{font-size:18px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px;padding-right:44px}
+.story p{font-size:16.5px;color:rgba(241,241,240,.88)}
+.story b{font-weight:500;color:var(--ink)}
+.story .go{position:absolute;top:22px;right:22px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:15px;transition:transform .25s}
+.story a:hover .go{transform:translate(2px,-2px)}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
-.grid.wide{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s}
-a.card:hover,.card.hov:hover{transform:translateY(-3px);border-color:#c9d6ea;box-shadow:0 14px 30px rgba(11,37,69,.09)}
-.ic{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-size:18px;margin-bottom:8px}
-.card h3{font:600 17px/1.35 Inter,sans-serif;color:var(--navy)}
-.card .by{font-size:14.5px;color:var(--navy2)}
-.card .dt{font-size:13.5px;color:var(--muted)}
-.card p{font-size:15px;color:var(--muted);margin-top:4px}
-.card .go{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:6px}
-.center{margin:-18px 0 30px}
+.acc{display:grid;gap:16px;list-style:none;margin:0;padding:0}
+.acc details{background:var(--glass);border:1px solid var(--line);border-radius:14px;transition:border-color .25s,background .25s}
+.acc details[open],.acc details:hover{border-color:rgba(241,241,240,.5);background:rgba(255,255,255,.065)}
+.acc summary{list-style:none;cursor:pointer;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:4px 20px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h3{font-size:clamp(19px,2.4vw,24px);text-transform:uppercase;letter-spacing:.01em}
+.acc summary .plus{grid-row:1 / span 3;grid-column:2;align-self:start;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:20px;font-weight:300;transition:transform .3s}
+.acc details[open] .plus{transform:rotate(45deg)}
+.acc summary h4{font-size:clamp(18px,2.2vw,22px);margin-top:18px}
+.acc summary p{font-size:14px;color:var(--dim)}
+.panel{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin:0 28px;padding:22px 0 26px;gap:26px}
+.panel .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.panel p,.panel li{font-size:15px}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.panel strong{font-weight:500}
+.panel .more{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){.panel{grid-template-columns:1fr;gap:18px;margin:0 22px}.acc summary{padding:22px}}
 
-.contact{background:var(--navy);color:#dbe4f0}
-.contact .head small{color:#8fb3ff}
-.contact .head h2{color:#fff}
-.contact .head h2::after{background:#8fb3ff}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px;margin-bottom:34px}
-.ci{display:flex;gap:14px;align-items:flex-start;padding:20px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04);transition:background .2s}
-a.ci:hover{background:rgba(255,255,255,.09)}
-.ci>i{width:40px;height:40px;flex:none;border-radius:10px;display:grid;place-items:center;background:rgba(143,179,255,.16);color:#b9cfff;font-size:17px}
-.ci h4{font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#8fb3ff;margin-bottom:2px}
-.ci p{font-size:15px;color:#fff;overflow-wrap:anywhere}
-.connect{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
-.connect p{font:600 22px "Playfair Display",serif;color:#fff}
-.contact .soc a{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
-.contact .soc a:hover{background:#fff;color:var(--navy)}
-.contact .btn.solid{background:#fff;color:var(--navy);border-color:#fff}
-.contact .btn.solid:hover{background:#dbe7ff}
+.tl{position:relative;display:grid;gap:22px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.ti{position:relative;padding:22px 24px;overflow:hidden}
+.ti::before{content:"";position:absolute;left:-33px;top:50%;width:13px;height:13px;margin-top:-7px;border-radius:50%;border:2px solid var(--ink);background:var(--bg)}
+.tl .ti{overflow:visible}
+.ti .y{font-size:18px;color:rgba(241,241,240,.85)}
+.ti .big{position:absolute;right:20px;top:12px;font-size:clamp(40px,7vw,64px);font-weight:500;line-height:1;color:var(--faint);pointer-events:none}
+.ti h3{font-size:clamp(19px,2.3vw,23px);margin:12px 0 6px;padding-right:110px}
+.ti p{font-size:14.5px;color:var(--dim);max-width:640px}
+@media(max-width:560px){.ti h3{padding-right:0}.ti .big{opacity:.7}}
 
-footer{background:#071a33;color:#9fb0c6;padding:30px 24px;text-align:center;font-size:14px}
-footer .fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-bottom:12px}
-footer .fl a:hover{color:#fff}
+.prin{display:grid;gap:16px}
+.prin .card{padding:26px 28px}
+.prin h3{font-size:clamp(19px,2.4vw,23px);text-transform:uppercase;margin-bottom:14px}
+.prin em{display:block;font-size:14px;color:rgba(241,241,240,.85);margin-bottom:12px}
+.prin p{font-size:15px;color:var(--dim)}
+
+.cta{margin-top:16px;background:var(--yellow);color:#14193a;border-radius:14px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr auto;gap:20px 30px;align-items:end}
+.cta strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
+.cta h3{font-size:clamp(30px,5vw,52px);line-height:1;text-transform:uppercase;font-weight:500;margin-bottom:12px}
+.cta p{font-size:16px;max-width:520px}
+.cta a{display:inline-block;padding:14px 26px;border-radius:40px;background:#14193a;color:var(--yellow);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;transition:transform .2s}
+.cta a:hover{transform:translateY(-2px)}
+@media(max-width:640px){.cta{grid-template-columns:1fr}}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
+.grid .card{display:flex;flex-direction:column;gap:8px;padding:22px 24px;transition:border-color .25s,background .25s,transform .25s}
+.grid a.card:hover{border-color:rgba(241,241,240,.55);background:rgba(255,255,255,.075);transform:translateY(-3px)}
+.grid h3{font-size:16px;text-transform:uppercase;letter-spacing:.02em;line-height:1.35}
+.grid p{font-size:14px;color:var(--dim)}
+.grid .meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.contact a,.contact div{padding:22px 24px;display:flex;flex-direction:column;gap:6px;transition:border-color .25s,background .25s}
+.contact a:hover{border-color:rgba(241,241,240,.55);background:rgba(255,255,255,.075)}
+.contact span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.contact b{font-weight:400;font-size:17px;overflow-wrap:anywhere}
+
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:30px;padding:34px 22px 120px}
+footer .in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;align-items:center}
+footer .word{font-size:clamp(26px,6.6vw,74px);font-weight:300;letter-spacing:.14em;white-space:nowrap;text-transform:uppercase;color:rgba(241,241,240,.12);width:100%;line-height:1;margin-bottom:12px}
+footer .fl{display:flex;flex-wrap:wrap;gap:6px 18px}
+
+.pill{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;width:min(94vw,520px);display:flex;align-items:center;gap:12px;padding:8px 8px 8px 10px;border-radius:14px;background:rgba(28,36,74,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line)}
+.pill img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+.pill .pct{font-size:11px;letter-spacing:.1em;color:var(--dim);white-space:nowrap}
+.pill .cur{flex:1;text-align:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill button{width:40px;height:34px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;gap:0}
+.pill button i{display:block;width:16px;height:1px;background:currentColor;margin:2px 0;transition:transform .25s,opacity .25s}
+.pill button[aria-expanded="true"] i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.pill button[aria-expanded="true"] i:nth-child(2){opacity:0}
+.pill button[aria-expanded="true"] i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.menu{position:fixed;left:50%;bottom:76px;transform:translate(-50%,10px);z-index:29;width:min(94vw,520px);padding:10px;border-radius:14px;background:rgba(20,26,60,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:4px;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s}
+.menu.open{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.menu a{padding:12px 14px;border-radius:8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.menu a:hover,.menu a.act{background:rgba(255,255,255,.08)}
+.menu a span{color:var(--dim);margin-right:8px}
+@media(max-width:520px){.top .br{display:none}.top .in{grid-template-columns:1fr}.top .mark{justify-self:center}}
 </style>
 </head>
 <body>
-<nav>
-  <div class="bar">
-    <a class="brand" href="#home"><span>MS</span>Sabbir Hossen Sohag</a>
-    <button class="tog" id="tog" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
-    <ul id="menu"></ul>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="in">
+    <a class="br" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener">[ Download CV ]</a>
+    <a class="mark" href="#home" aria-label="Back to top">Sabbir Hossen</a>
+    <a class="br" href="#contact">[ Contact ]</a>
   </div>
-</nav>
+</header>
 
 <main>
-<section class="hero" id="home">
+<section class="hero" id="home" data-label="Home">
   <div class="wrap">
     <div class="hgrid">
-      <div>
-        <div class="eyebrow">Territory Officer at Robi Axiata PLC</div>
-        <h1>MD Sabbir Hossen Sohag</h1>
-        <p class="lead">Sales and distribution professional with a BBA in Banking and Insurance, leading field teams in Barishal and building skills in supply chain and generative AI.</p>
-        <div class="tags" id="tags"></div>
-        <div class="btns">
-          <a class="btn solid" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i>Download CV</a>
-          <a class="btn line" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>View LinkedIn</a>
-        </div>
-        <div class="soc" id="soc1"></div>
-      </div>
-      <div class="photo">
-        <img src="profile.jpg" alt="MD Sabbir Hossen Sohag">
-        <div class="badge"><i class="fa-solid fa-location-dot"></i><div><b>Barishal, Bangladesh</b>Sales and distribution</div></div>
-      </div>
-    </div>
-    <div class="stats reveal" id="stats"></div>
-  </div>
-</section>
-
-<section class="sec" id="about">
-  <div class="wrap">
-    <div class="head reveal"><small>About me</small><h2>Results on the ground, learning every day</h2></div>
-    <div class="two">
       <div class="reveal">
-        <p>I'm MD Sabbir Hossen Sohag, a Territory Officer at Robi Axiata PLC and a BBA graduate in Banking and Insurance from the University of Rajshahi. I work on the ground with distributors, retailers and field teams, turning daily targets into steady results.</p>
-        <p>My experience covers sales and distribution management, distributor and retailer relations, field team leadership, target planning and daily performance reporting. Alongside my work I keep learning supply chain, data and generative AI through programs by CSCMP, Fractal Analytics, Unilever and the Aspire Institute.</p>
-        <p>I am eager to keep learning, contribute sincerely to my team and grow with an organization over the long term.</p>
+        <div class="eyebrow">Sales &amp; Distribution</div>
+        <h1>MD Sabbir Hossen Sohag</h1>
+        <p class="tag">I am a Territory Officer at Robi Axiata PLC. I lead teams, distributors and retailers on the ground, and I keep learning supply chain and AI every day.</p>
+        <div class="links" id="soc1"></div>
       </div>
-      <div class="skills reveal" id="skills"></div>
+      <div class="portrait reveal">
+        <img src="profile.jpg" alt="MD Sabbir Hossen Sohag">
+        <div class="bar"><span>Sabbir Hossen Sohag</span><span>Barishal, Bangladesh</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="experience">
+<section class="sec" id="bio" data-label="Biography">
   <div class="wrap">
-    <div class="head reveal"><small>Career</small><h2>Professional experience</h2></div>
+    <div class="card biohead reveal">
+      <h2>Biography</h2>
+      <span class="br">[ Territory Officer / Team Leader / Lifelong Learner ]</span>
+      <hr>
+      <p>I work where business is won: in the market, with distributors, retailers and field teams. I bring a BBA in Banking and Insurance, a habit of learning and a steady focus on results.</p>
+    </div>
+    <div class="story" id="story"></div>
+  </div>
+</section>
+
+<section class="sec" id="experience" data-label="Experience">
+  <div class="wrap">
+    <div class="shead reveal"><div><div class="eyebrow">Experience</div><h2>Career Highlights</h2></div><p>The roles that shaped me. Tap a card to see the work, the numbers and the skills.</p></div>
+    <ul class="acc" id="exp"></ul>
+  </div>
+</section>
+
+<section class="sec" id="journey" data-label="The Journey">
+  <div class="wrap">
+    <div class="shead reveal"><div><div class="eyebrow">The Journey</div><h2>Life of Sabbir</h2></div><p>Every key milestone, from school to the field.</p></div>
     <div class="tl" id="tl"></div>
   </div>
 </section>
 
-<section class="sec" id="education">
+<section class="sec" id="strengths" data-label="Strengths">
   <div class="wrap">
-    <div class="head reveal"><small>Academics</small><h2>Education</h2></div>
-    <div class="grid wide" id="edu"></div>
+    <div class="shead reveal"><div><div class="eyebrow">Strengths</div><h2>How I Work</h2></div></div>
+    <div class="prin" id="prin"></div>
+    <div class="cta reveal">
+      <div><strong>The CV</strong><h3>Full Career Record</h3><p>Education, experience, training and certifications in one document.</p></div>
+      <a href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener">Get the CV</a>
+    </div>
   </div>
 </section>
 
-<section class="sec alt" id="certifications">
+<section class="sec" id="projects" data-label="Projects">
   <div class="wrap">
-    <div class="head reveal"><small>Continuous learning</small><h2>Licenses and certifications</h2></div>
-    <div class="center reveal"><a class="btn line" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/details/certifications/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>View credentials on LinkedIn</a></div>
+    <div class="shead reveal"><div><div class="eyebrow">Projects</div><h2>Built with AI</h2></div><p>My side projects that turn ideas into working tools.</p></div>
+    <ul class="acc" id="proj"></ul>
+  </div>
+</section>
+
+<section class="sec" id="certifications" data-label="Credentials">
+  <div class="wrap">
+    <div class="shead reveal"><div><div class="eyebrow">Credentials</div><h2>Certifications</h2></div><a class="br" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/details/certifications/" target="_blank" rel="noopener">[ View on LinkedIn ]</a></div>
     <div class="grid" id="certs"></div>
   </div>
 </section>
 
-<section class="sec" id="activities">
+<section class="sec" id="activities" data-label="Beyond Work">
   <div class="wrap">
-    <div class="head reveal"><small>Beyond work</small><h2>Activities and volunteering</h2></div>
-    <div class="grid wide" id="acts"></div>
+    <div class="shead reveal"><div><div class="eyebrow">Beyond Work</div><h2>Activities</h2></div></div>
+    <div class="grid" id="acts"></div>
   </div>
 </section>
 
-<section class="sec alt" id="highlights">
+<section class="sec" id="contact" data-label="Contact">
   <div class="wrap">
-    <div class="head reveal"><small>Featured projects</small><h2>Projects and highlights</h2></div>
-    <div class="grid wide" id="projects"></div>
-  </div>
-</section>
-
-<section class="sec contact" id="contact">
-  <div class="wrap">
-    <div class="head reveal"><small>Contact</small><h2>Let's work together</h2></div>
-    <div class="cgrid reveal">
-      <div class="ci"><i class="fa-solid fa-location-dot"></i><div><h4>Location</h4><p>Barishal, Bangladesh</p></div></div>
-      <a class="ci" href="mailto:mdsabbirhossensohag@gmail.com"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p>mdsabbirhossensohag@gmail.com</p></div></a>
-      <a class="ci" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><div><h4>LinkedIn</h4><p>View my profile</p></div></a>
-      <a class="ci" href="https://github.com/MDSABBIRHOSSENSOHAG" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><div><h4>GitHub</h4><p>github.com/MDSABBIRHOSSENSOHAG</p></div></a>
-    </div>
-    <div class="connect reveal">
-      <p>Connect with me</p>
-      <div class="soc" id="soc2"></div>
-      <a class="btn solid" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i>Download CV</a>
-    </div>
+    <div class="shead reveal"><div><div class="eyebrow">Contact</div><h2>Let's Connect</h2></div><p>I am open to a conversation. The fastest way to reach me is email or LinkedIn.</p></div>
+    <div class="contact reveal" id="contactGrid"></div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="fl" id="fl"></div>
-  <p>&copy; 2026 MD Sabbir Hossen Sohag. All rights reserved.</p>
+  <div class="in">
+    <div class="word" aria-hidden="true">Sabbir Hossen</div>
+    <div class="fl" id="fl"></div>
+    <span class="br">&copy; 2026 MD Sabbir Hossen Sohag. All rights reserved.</span>
+    <a class="br" href="#home">[ Back to top ]</a>
+  </div>
 </footer>
+
+<div class="menu" id="menu" role="navigation" aria-label="Sections"></div>
+<div class="pill">
+  <img src="profile.jpg" alt="">
+  <span class="pct">SCROLL <b id="pct">000%</b></span>
+  <span class="cur" id="cur">Home</span>
+  <button id="tog" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</div>
 
 <script>
 {
-const nav = [['about','About'],['experience','Experience'],['education','Education'],['certifications','Certifications'],['activities','Activities'],['highlights','Projects'],['contact','Contact']];
-const tags = ['Territory Officer','Sales & Distribution','Team Leader','Supply Chain','Generative AI Learner','Aspire Leader','Banking & Insurance Graduate','Distributor Management','Problem Solver','BNCC Cadet Corporal'];
-const stats = [['600+','Active retailers served'],['19','Field team members'],['109%','Peak SIM activation vs target'],['116%','Peak active outlets vs target']];
-const soc = [['https://www.linkedin.com/in/mdsabbirhossen-sohag/','fa-brands fa-linkedin-in','LinkedIn'],['https://github.com/MDSABBIRHOSSENSOHAG','fa-brands fa-github','GitHub'],['https://www.facebook.com/MDSABBlRHOSSENSOHAG/','fa-brands fa-facebook-f','Facebook'],['mailto:mdsabbirhossensohag@gmail.com','fa-solid fa-envelope','Email']];
-const skills = [
-  ['Sales & Distribution','fa-truck-fast'],['Distributor Management','fa-handshake'],['Retailer Management','fa-store'],['Team Leadership','fa-people-group'],
-  ['Target Planning','fa-bullseye'],['Supply Chain','fa-boxes-stacked'],['Generative AI','fa-robot'],['Data Reporting','fa-chart-column'],
-  ['Customer Relationship Management','fa-user-check'],['Communication','fa-comments'],['Critical Thinking','fa-brain'],['Presentation','fa-person-chalkboard'],
-  ['Microsoft Office','fa-file-excel'],['Banking & Finance','fa-building-columns'],['Accounting','fa-calculator'],['Training & Development','fa-chalkboard-user'],['ClickUp','fa-list-check']];
+const soc = [['https://www.linkedin.com/in/mdsabbirhossen-sohag/','LinkedIn'],['https://github.com/MDSABBIRHOSSENSOHAG','GitHub'],['https://www.facebook.com/MDSABBlRHOSSENSOHAG/','Facebook'],['mailto:mdsabbirhossensohag@gmail.com','Email']];
+const story = [
+  ['The Foundation','#journey','I earned GPA 5.00 in my <b>Secondary School Certificate at Jamira High School</b> and my <b>Higher Secondary Certificate at Rajshahi College</b>, then completed a <b>BBA in Banking and Insurance at the University of Rajshahi</b> in 2026. On campus I served as a Cadet Corporal in the Bangladesh National Cadet Corps and as a Campus Ambassador. The full path is mapped in the <b>Life of Sabbir</b> timeline.'],
+  ['First Steps in Finance','#experience','At <b>ICB Capital Management Ltd</b> in Rajshahi I opened and linked client Beneficiary Owner accounts on the Central Depository Bangladesh system, and learned how credit is sanctioned for client accounts. More in <b>Career Highlights</b>.'],
+  ['Leading on the Ground','#experience','In May 2026 I joined <b>Robi Axiata PLC</b> as a Territory Officer. I run two distribution houses with <b>600+ active retailers</b> and a field team of 19. In July and August 2026 my territory reached up to <b>109% of its SIM activation target</b> and <b>116% of its active outlet target</b>.'],
+  ['Learning Without Limits','#certifications','I completed the <b>Aspire Leaders Program</b>, founded by Harvard Business School faculty, and I keep building skills in supply chain, data and generative AI through <b>CSCMP</b>, <b>Fractal Analytics</b> and <b>Unilever</b> programs. See <b>Certifications</b>.'],
+  ['Building with AI','#projects','I build small tools that solve real problems, including <b>Telecom Offer Watch</b>, an AI agent that checks mobile offers, and <b>Chhabbish</b>, a web app for young people. See <b>Projects</b>.']];
 const exp = [
-  ['Robi Axiata PLC','fa-tower-cell','May 2026 to Present','Territory Officer, Sales & Distribution','Running two distribution houses with 600+ active retailers and a field team of 19 in Patuakhali, Barishal. I plan SIM activation and recharge targets, track stock and daily results, and lead field campaigns. Reached up to 109% of the SIM activation target and 116% of the active outlet target in July and August 2026.'],
-  ['ICB Capital Management Ltd','fa-building-columns','Jan 2026 to Apr 2026','Intern, Customer Relationship Management','Opened and linked client BO accounts on the CDBL system at the Rajshahi branch, and learned the credit sanctioning process for client accounts.'],
-  ['Aspire Institute','fa-earth-asia','Aug 2025 to Oct 2025','Aspire Leaders Program 2025','Completed a 9 week global leadership program founded by Harvard Business School faculty, focused on leadership, critical thinking and communication.'],
-  ['Remote Client Support','fa-headset','Amazon sellers, USA and Canada','Client Issue Resolution with a Third Party Agency','Worked with a third party agency using ClickUp to manage and resolve client issues on warehouse operations, packaging coordination, shipment routing and product returns.']];
-const edu = [
-  ['University of Rajshahi','fa-building-columns','Bachelor of Business Administration (BBA), Banking and Insurance','Graduated 2026'],
-  ['Rajshahi College','fa-school','Higher Secondary Certificate, Business Studies, GPA 5.00','2020'],
-  ['Jamira High School','fa-book-open','Secondary School Certificate, Science, GPA 5.00','2018']];
+  {t:'Robi Axiata PLC',s:'Territory Officer, Sales & Distribution',l:'May 2026 to Present · Patuakhali, Barishal',
+   role:'I run two distribution houses in Patuakhali. I plan SIM activation and recharge targets, track stock and daily results, and lead field campaigns with distributors and retailers.',
+   nums:['<strong>2</strong> distribution houses','<strong>600+</strong> active retailers','Field team of <strong>19</strong>','Up to <strong>109%</strong> of SIM activation target','Up to <strong>116%</strong> of active outlet target (July and August 2026)'],
+   skills:['Distributor management','Target planning','Field campaigns','Daily performance reporting']},
+  {t:'ICB Capital Management Ltd',s:'Intern, Customer Relationship Management',l:'January 2026 to April 2026 · Rajshahi',
+   role:'I opened and linked client Beneficiary Owner accounts on the Central Depository Bangladesh system at the Rajshahi branch, and learned the credit sanctioning process for client accounts.',
+   nums:['<strong>3</strong> month internship','Capital market operations'],
+   skills:['Customer relationship management','Beneficiary Owner account processing','Credit process']},
+  {t:'Aspire Institute',s:'Aspire Leaders Program 2025',l:'August 2025 to October 2025 · Virtual',
+   role:'I completed a global leadership program founded by Harvard Business School faculty, focused on leadership, critical thinking and communication.',
+   nums:['<strong>9</strong> week program','Global cohort'],
+   skills:['Leadership','Critical thinking','Communication']},
+  {t:'Remote Client Support',s:'Client Issue Resolution with a Third Party Agency',l:'Amazon sellers, USA and Canada',
+   role:'I worked with a third party agency using ClickUp to manage and resolve client issues on warehouse operations, packaging coordination, shipment routing and product returns.',
+   nums:['Clients in <strong>2</strong> countries'],
+   skills:['ClickUp','Issue resolution','Logistics coordination']}];
+const proj = [
+  {t:'Telecom Offer Watch',s:'An AI agent for mobile offers',l:'December 2026 · Python and Claude Agent SDK',
+   role:'I built an AI agent that finds mobile offers in Bangladesh, then checks each one against its own web page so only verified offers are reported.',
+   nums:['Public on GitHub'],skills:['Python','AI agents','Web research'],u:'https://github.com/MDSABBIRHOSSENSOHAG/TelecomOfferWatch',c:'[ View on GitHub ]'},
+  {t:'Chhabbish',s:'A web app for young people',l:'December 2026 · Live on the web',
+   role:'I built a "my 2026" quiz that turns answers into shareable story cards.',
+   nums:['Live and free to use'],skills:['Product design','Web app'],u:'https://chhabbish.netlify.app',c:'[ Open the app ]'},
+  {t:'Voting with Blockchain',s:'Capstone project, IIT Kanpur',l:'January 2023 to March 2023',
+   role:'I designed a tamper resistant voting process as the capstone of the Professional Certificate Program in Blockchain.',
+   nums:['Program capstone'],skills:['Blockchain','System design'],u:'https://certificates.simplicdn.net/share/4244566.pdf',c:'[ View certificate ]'}];
+const tl = [
+  ['2018','Secondary School Certificate, Science','Jamira High School, GPA 5.00.'],
+  ['2020','Higher Secondary Certificate, Business Studies','Rajshahi College, GPA 5.00.'],
+  ['2022','First Certificates','Programming Essential in Python by Grameenphone, and the Bangladesh Youth Challenge by ILO.'],
+  ['2023','Blockchain and Campus Ambassador','Professional Certificate Program in Blockchain by IIT Kanpur, and Campus Ambassador for Don Sumdany Facilitation.'],
+  ['2025','Supply Chain Data and Aspire','Unilever Supply Chain Data Analyst program, then the Aspire Leaders Program.'],
+  ['2026','ICB Capital and BBA','My internship at ICB Capital Management, then my graduation from the University of Rajshahi.'],
+  ['2026','Joined Robi Axiata PLC','Territory Officer for sales and distribution in Patuakhali, Barishal.'],
+  ['2026','Generative AI','Data Frameworks for Generative AI by Fractal Analytics, and Generative AI for Supply Chain Professional by CSCMP.'],
+  ['2026','Built with AI','Launched Telecom Offer Watch, Chhabbish and this website.']];
+const prin = [
+  ['Sales & Distribution','Distributors, retailers, results.','I plan SIM activation and recharge targets, track stock and daily numbers, and run field campaigns with distribution houses.'],
+  ['Team Leadership','Leading from the field.','I guide a field team of 19 and build strong working relations with distributors and retailers. Earlier, I served as a Cadet Corporal in the Bangladesh National Cadet Corps.'],
+  ['Data & Reporting','Numbers that drive action.','I report daily performance and work in Microsoft Office, backed by supply chain data training from Unilever.'],
+  ['Learning & AI','Always learning, always building.','I study generative AI through CSCMP and Fractal Analytics programs, and I build small AI tools with Python.']];
 const certs = [
-  ['Generative AI for Supply Chain Professional','fa-robot','CSCMP and LinkedIn Learning','Issued Dec 2026','https://www.linkedin.com/learning/certificates/1fbe1f14fddc812d46570afe23e52e0c802cbff480f2c759d9cf910a5a742d59'],
-  ['Data Frameworks for Generative AI','fa-diagram-project','Fractal Analytics, Coursera','Issued 2026','https://www.coursera.org/account/accomplishments/verify/2R1U6SUIQV1F'],
-  ['Aspire Leaders Program 2025','fa-medal','Aspire Institute','Issued Oct 2025',''],
-  ['Unilever Supply Chain Data Analyst','fa-chart-line','Unilever, Coursera','Issued Mar 2025',''],
-  ['Empowering Youth for Economic Revelation','fa-lightbulb','IQAC RU and BIDA','Issued 2025',''],
-  ['Professional Certificate Program in Blockchain','fa-link','IIT Kanpur','Issued May 2023',''],
-  ['Bangladesh Youth Challenge 2022','fa-flag','ILO','Issued 2022',''],
-  ['Programming Essential in Python','fa-code','Grameenphone Ltd','Issued Jun 2022','']];
+  ['Generative AI for Supply Chain Professional','CSCMP and LinkedIn Learning','December 2026','https://www.linkedin.com/learning/certificates/1fbe1f14fddc812d46570afe23e52e0c802cbff480f2c759d9cf910a5a742d59'],
+  ['Data Frameworks for Generative AI','Fractal Analytics, Coursera','September 2026','https://www.coursera.org/account/accomplishments/verify/2R1U6SUIQV1F'],
+  ['Aspire Leaders Program 2025','Aspire Institute','October 2025',''],
+  ['Unilever Supply Chain Data Analyst','Unilever, Coursera','March 2025',''],
+  ['Empowering Youth for Economic Revelation','IQAC RU and BIDA','2025',''],
+  ['Professional Certificate Program in Blockchain','IIT Kanpur','May 2023',''],
+  ['Bangladesh Youth Challenge 2022','ILO','2022',''],
+  ['Programming Essential in Python','Grameenphone Ltd','June 2022','']];
 const acts = [
-  ['Cadet Corporal','fa-shield-halved','Bangladesh National Cadet Corps (BNCC), University of Rajshahi',''],
-  ['Campus Ambassador','fa-bullhorn','Don Sumdany Facilitation','Mar 2023 to Feb 2024'],
-  ['Aspire Alumni','fa-earth-americas','Aspire Institute global community','2025 to Present'],
-  ['Member','fa-users','Rajshahi College Business Club (RCBC)','']];
-const projects = [
-  ['Telecom Offer Watch','fa-satellite-dish','AI agent project, GitHub','Dec 2026','Finds mobile offers in Bangladesh, then checks each one against its own web page. Built with Python and the Claude Agent SDK.','https://github.com/MDSABBIRHOSSENSOHAG/TelecomOfferWatch','View on GitHub'],
-  ['Chhabbish','fa-mobile-screen','Web app for young people','Dec 2026','A "my 2026" quiz with shareable story cards, live on the web.','https://chhabbish.netlify.app','Open the app'],
-  ['Voting with Blockchain','fa-check-to-slot','Capstone project, IIT Kanpur','Jan 2023 to Mar 2023','A tamper resistant voting process designed as the capstone of the Professional Certificate Program in Blockchain.','https://certificates.simplicdn.net/share/4244566.pdf','View certificate']];
+  ['Cadet Corporal','Bangladesh National Cadet Corps (BNCC), University of Rajshahi',''],
+  ['Campus Ambassador','Don Sumdany Facilitation','March 2023 to February 2024'],
+  ['Aspire Alumni','Aspire Institute global community','2025 to Present'],
+  ['Member','Rajshahi College Business Club (RCBC)','']];
+const contact = [
+  ['Email','mdsabbirhossensohag@gmail.com','mailto:mdsabbirhossensohag@gmail.com'],
+  ['LinkedIn','View profile','https://www.linkedin.com/in/mdsabbirhossen-sohag/'],
+  ['GitHub','MDSABBIRHOSSENSOHAG','https://github.com/MDSABBIRHOSSENSOHAG'],
+  ['Facebook','Follow','https://www.facebook.com/MDSABBlRHOSSENSOHAG/'],
+  ['Location','Barishal, Bangladesh','']];
 
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const $ = id => document.getElementById(id);
-const ext = u => u ? ` href="${u}" target="_blank" rel="noopener"` : '';
+const ext = u => u.startsWith('http') ? ' target="_blank" rel="noopener"' : '';
 
-$('menu').innerHTML = nav.map(([id,t]) => `<li><a href="#${id}">${t}</a></li>`).join('') + '<li><a class="cta" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener">Download CV</a></li>';
-$('fl').innerHTML = nav.map(([id,t]) => `<a href="#${id}">${t}</a>`).join('');
-$('tags').innerHTML = tags.map(t => `<span>${esc(t)}</span>`).join('');
-$('stats').innerHTML = stats.map(([n,l]) => `<div><b>${n}</b><span>${esc(l)}</span></div>`).join('');
-const socHtml = soc.map(([u,ic,l]) => `<a href="${u}" ${u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} aria-label="${l}" title="${l}"><i class="${ic}"></i></a>`).join('');
-$('soc1').innerHTML = socHtml; $('soc2').innerHTML = socHtml;
-$('skills').innerHTML = '<h3>Key skills</h3>' + skills.map(([t,ic]) => `<span><i class="fa-solid ${ic}"></i>${esc(t)}</span>`).join('');
-$('tl').innerHTML = exp.map(([org,ic,d,role,txt]) => `<div class="ti reveal"><div class="when">${esc(d)}</div><div class="body"><h3><i class="fa-solid ${ic}"></i>${esc(org)}</h3><div class="role">${esc(role)}</div><p>${esc(txt)}</p></div></div>`).join('');
-$('edu').innerHTML = edu.map(([s,ic,deg,y]) => `<div class="card reveal"><div class="ic"><i class="fa-solid ${ic}"></i></div><h3>${esc(s)}</h3><div class="by">${esc(deg)}</div><div class="dt">${esc(y)}</div></div>`).join('');
-$('certs').innerHTML = certs.map(([t,ic,by,d,u]) => `<${u ? 'a' : 'div'} class="card reveal"${ext(u)}><div class="ic"><i class="fa-solid ${ic}"></i></div><h3>${esc(t)}</h3><div class="by">${esc(by)}</div><div class="dt">${esc(d)}</div>${u ? '<span class="go">Verify credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>' : ''}</${u ? 'a' : 'div'}>`).join('');
-$('acts').innerHTML = acts.map(([t,ic,org,d]) => `<div class="card reveal"><div class="ic"><i class="fa-solid ${ic}"></i></div><h3>${esc(t)}</h3><div class="by">${esc(org)}</div>${d ? `<div class="dt">${esc(d)}</div>` : ''}</div>`).join('');
-$('projects').innerHTML = projects.map(([t,ic,kind,d,txt,u,cta]) => `<a class="card reveal"${ext(u)}><div class="ic"><i class="fa-solid ${ic}"></i></div><h3>${esc(t)}</h3><div class="by">${esc(kind)}</div><div class="dt">${esc(d)}</div><p>${esc(txt)}</p><span class="go">${esc(cta)} <i class="fa-solid fa-arrow-right"></i></span></a>`).join('');
+$('soc1').innerHTML = soc.map(([u,l]) => `<a class="br" href="${u}"${ext(u)}>[ ${l} ]</a>`).join('');
+$('fl').innerHTML = soc.map(([u,l]) => `<a class="br" href="${u}"${ext(u)}>${l}</a>`).join('');
+$('story').innerHTML = story.map(([h,to,p]) => `<a class="card reveal" href="${to}"><h3>${esc(h)}</h3><p>${p}</p><span class="go" aria-hidden="true">&#8599;</span></a>`).join('');
+const accItem = x => `<li class="reveal"><details><summary><h3>${esc(x.t)}</h3><span class="plus" aria-hidden="true">+</span><h4>${esc(x.s)}</h4><p>${esc(x.l)}</p></summary><div class="panel"><div><div class="k">The work</div><p>${esc(x.role)}</p></div><div><div class="k">Key numbers</div><ul>${x.nums.map(n => `<li>${n}</li>`).join('')}</ul></div><div><div class="k">Skills</div><ul>${x.skills.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>${x.u ? `<a class="br more" href="${x.u}" target="_blank" rel="noopener">${esc(x.c)}</a>` : ''}</div></details></li>`;
+$('exp').innerHTML = exp.map(accItem).join('');
+$('proj').innerHTML = proj.map(accItem).join('');
+$('tl').innerHTML = tl.map(([y,h,p]) => `<div class="card ti reveal"><span class="big" aria-hidden="true">${y}</span><div class="y">${y}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+$('prin').innerHTML = prin.map(([h,e,p]) => `<div class="card reveal"><h3>${esc(h)}</h3><em>${esc(e)}</em><p>${esc(p)}</p></div>`).join('');
+$('certs').innerHTML = certs.map(([t,by,d,u]) => u
+  ? `<a class="card reveal" href="${u}" target="_blank" rel="noopener"><h3>${esc(t)}</h3><p>${esc(by)}</p><div class="meta"><span>${esc(d)}</span><span>Verify &#8599;</span></div></a>`
+  : `<div class="card reveal"><h3>${esc(t)}</h3><p>${esc(by)}</p><div class="meta"><span>${esc(d)}</span></div></div>`).join('');
+$('acts').innerHTML = acts.map(([t,o,d]) => `<div class="card reveal"><h3>${esc(t)}</h3><p>${esc(o)}</p>${d ? `<div class="meta"><span>${esc(d)}</span></div>` : ''}</div>`).join('');
+$('contactGrid').innerHTML = contact.map(([k,v,u]) => u ? `<a class="card" href="${u}"${ext(u)}><span>${k}</span><b>${esc(v)}</b></a>` : `<div class="card"><span>${k}</span><b>${esc(v)}</b></div>`).join('');
 
-const tog = $('tog'), menu = $('menu');
-tog.addEventListener('click', () => { const o = menu.classList.toggle('open'); tog.setAttribute('aria-expanded', o); });
-menu.addEventListener('click', e => { if (e.target.closest('a')) { menu.classList.remove('open'); tog.setAttribute('aria-expanded', false); } });
+const secs = [...document.querySelectorAll('main section[data-label]')];
+const menu = $('menu'), tog = $('tog');
+menu.innerHTML = secs.map((s,i) => `<a href="#${s.id}"><span>${String(i + 1).padStart(2,'0')}</span>${esc(s.dataset.label)}</a>`).join('') + '<a href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener"><span>CV</span>Download</a>';
+const setMenu = o => { menu.classList.toggle('open', o); tog.setAttribute('aria-expanded', o); tog.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); };
+tog.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); revealObs.unobserve(e.target); } }), { threshold: .1 });
+const pct = $('pct'), cur = $('cur');
+const onScroll = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  pct.textContent = String(Math.round(max > 0 ? scrollY / max * 100 : 0)).padStart(3,'0') + '%';
+};
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+const links = [...menu.querySelectorAll('a[href^="#"]')];
+const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { cur.textContent = e.target.dataset.label; links.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + e.target.id)); } }), { rootMargin: '-45% 0px -50% 0px' });
+secs.forEach(s => secObs.observe(s));
+
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); revealObs.unobserve(e.target); } }), { threshold: .08 });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
-
-const links = [...menu.querySelectorAll('a:not(.cta)')];
-const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-nav.forEach(([id]) => { const s = $(id); if (s) secObs.observe(s); });
 }
 </script>
 </body>
