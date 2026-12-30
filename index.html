@@ -107,6 +107,7 @@ footer .fl a{display:inline-flex;align-items:center;gap:8px;font-size:12px;lette
 footer .fl a:hover{color:var(--ink)}
 footer .copy{font-size:13px;color:var(--dim);margin:0}
 </style>
+<script data-goatcounter="https://mdsabbir.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -128,8 +129,8 @@ footer .copy{font-size:13px;color:var(--dim);margin:0}
     <p class="tags" id="tags"></p>
     <div class="soc" id="soc1"></div>
     <div class="btns">
-      <a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>View LinkedIn</a>
-      <a class="btn y" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>View CV</a>
+      <a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener" data-goatcounter-click="linkedin" data-goatcounter-title="View LinkedIn"><i class="fa-brands fa-linkedin"></i>View LinkedIn</a>
+      <a class="btn y" href="MD_Sabbir_Hossen_Sohag_CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-view" data-goatcounter-title="View CV"><i class="fa-solid fa-file-lines"></i>View CV</a>
     </div>
   </div>
 </section>
@@ -168,7 +169,7 @@ footer .copy{font-size:13px;color:var(--dim);margin:0}
 <section class="sec alt" id="certifications">
   <div class="wrap">
     <h2 class="reveal"><i class="fa-solid fa-certificate"></i>Licenses &amp; certifications</h2>
-    <div class="center reveal"><a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/details/certifications/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>View credentials on LinkedIn</a></div>
+    <div class="center reveal"><a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/details/certifications/" target="_blank" rel="noopener" data-goatcounter-click="linkedin-credentials" data-goatcounter-title="LinkedIn credentials"><i class="fa-brands fa-linkedin"></i>View credentials on LinkedIn</a></div>
     <div class="grid" id="certs"></div>
   </div>
 </section>
@@ -194,9 +195,9 @@ footer .copy{font-size:13px;color:var(--dim);margin:0}
     <div class="box contact reveal">
       <div class="cgrid">
         <div class="ci"><i class="fa-solid fa-location-dot"></i><div><h4>Location</h4><p>Barishal, Bangladesh</p></div></div>
-        <div class="ci"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p><a href="mailto:mdsabbirhossensohag@gmail.com">mdsabbirhossensohag@gmail.com</a></p></div></div>
-        <div class="ci"><i class="fa-brands fa-github"></i><div><h4>GitHub</h4><p><a href="https://github.com/MDSABBIRHOSSENSOHAG" target="_blank" rel="noopener">github.com/MDSABBIRHOSSENSOHAG</a></p></div></div>
-        <div class="ci"><i class="fa-brands fa-linkedin"></i><div><h4>Professional profile</h4><a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>View LinkedIn</a></div></div>
+        <div class="ci"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p><a href="mailto:mdsabbirhossensohag@gmail.com" data-goatcounter-click="email" data-goatcounter-title="Email">mdsabbirhossensohag@gmail.com</a></p></div></div>
+        <div class="ci"><i class="fa-brands fa-github"></i><div><h4>GitHub</h4><p><a href="https://github.com/MDSABBIRHOSSENSOHAG" target="_blank" rel="noopener" data-goatcounter-click="github" data-goatcounter-title="GitHub">github.com/MDSABBIRHOSSENSOHAG</a></p></div></div>
+        <div class="ci"><i class="fa-brands fa-linkedin"></i><div><h4>Professional profile</h4><a class="btn" href="https://www.linkedin.com/in/mdsabbirhossen-sohag/" target="_blank" rel="noopener" data-goatcounter-click="linkedin" data-goatcounter-title="View LinkedIn"><i class="fa-brands fa-linkedin"></i>View LinkedIn</a></div></div>
       </div>
       <div class="connect"><h4>Connect with me</h4><div class="soc" id="soc2"></div></div>
     </div>
@@ -256,7 +257,7 @@ const ext = u => u ? ` href="${u}" target="_blank" rel="noopener"` : '';
 $('menu').innerHTML = nav.map(([id,t,ic]) => `<li><a href="#${id}"><i class="fa-solid ${ic}"></i>${t}</a></li>`).join('');
 $('fl').innerHTML = nav.map(([id,t,ic]) => `<a href="#${id}"><i class="fa-solid ${ic}"></i>${t}</a>`).join('');
 $('tags').innerHTML = tags.map(t => `<span>${esc(t)}</span>`).join('');
-const socHtml = soc.map(([u,ic,l]) => `<a href="${u}" ${u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} aria-label="${l}" title="${l}"><i class="${ic}"></i></a>`).join('');
+const socHtml = soc.map(([u,ic,l]) => `<a href="${u}" ${u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} aria-label="${l}" title="${l}" data-goatcounter-click="social-${l.toLowerCase()}" data-goatcounter-title="${l} icon"><i class="${ic}"></i></a>`).join('');
 $('soc1').innerHTML = socHtml; $('soc2').innerHTML = socHtml;
 $('skills').innerHTML = skills.map(([t,ic]) => `<span><i class="fa-solid ${ic}"></i>${esc(t)}</span>`).join('');
 $('tl').innerHTML = exp.map(([org,ic,d,role,txt]) => `<div class="ti reveal"><div class="card"><h3><i class="fa-solid ${ic}"></i>${esc(org)}</h3><div class="meta"><i class="fa-solid fa-calendar-days"></i>${esc(d)}</div><div class="role">${esc(role)}</div><p>${esc(txt)}</p></div></div>`).join('');
